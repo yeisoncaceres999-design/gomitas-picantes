@@ -1,0 +1,119 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #222222;
+    margin: 0;
+}
+
+h1 {
+    color: #c62828;
+}
+
+header {
+    background-color: #c62828;
+    padding: 16px;
+}
+header a, header span {
+    color: white;
+    margin-right: 16px;
+}
+
+main {
+    padding: 16px;
+}
+
+footer {
+    padding: 16px;
+}
+
+label, input, select, textarea {
+    display: block;
+}
+
+input, select, textarea {
+    margin-bottom: 16px;
+}
+
+input, select, textarea, button {
+    padding: 12px;
+    font-size: 16px;
+}
+
+form {
+    margin-bottom: 24px;
+}
+
+.productos {
+    display: flex;
+    gap: 24px;
+}
+
+article {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+button {
+    background-color: #c62828;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:disabled {
+    background-color: #cccccc;
+    color: #555555;
+    cursor: not-allowed;
+}
+
+.boton-principal {
+    display: inline-block;
+    background-color: #c62828;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.boton-secundario {
+    background-color: white;
+    color: #c62828;
+    border: 1px solid #c62828;
+}
+
+table {
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #dddddd;
+    padding: 8px 12px;
+}
+
+th { 
+    background-color: #fbe9e7;
+}
+
+a:focus, button:focus, input:focus, select:focus, textarea:focus{
+
+    outline: 3px solid #222222;
+    outline-offset: 2px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    .productos {
+        flex-direction: column;
+    }
+}
+
+
+

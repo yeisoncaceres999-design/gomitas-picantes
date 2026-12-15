@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Envío - Juanjo & Angie</title>
+    <link rel="stylesheet" href="estilos.css">
+     <link rel="icon" href="img/gomitas-picantes.png">
+  </head>
+  <body>
+    <header>
+        <nav>
+            <a href="index.html">JUANJO & ANGIE</a>
+            <a href="index.html">Catálogo</a>
+            <a href="carrito.html">🛒(2)</a>
+            <span>Hola, Juan</span>
+            <a href="index.html">Cerrar sesión</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Datos de envío</h1>
+        <form action="confirmacion.html">
+             <label for="envio-municipio">Municipio</label>
+             <select id="envio-municipio">
+                 <option>Bucaramanga</option>
+                 <option>Floridablanca</option>
+                 <option>Piedecuesta</option>
+                 <option>Girón</option>
+             </select>
+             <label for="envio-direccion">Dirección</label>
+             <input type="text" id="envio-direccion" value="Calle 45 # 27-30">
+             <label for="envio-telefono">Teléfono</label>
+             <input type="tel" id="envio-telefono" value="3001235674">
+             <label for="envio-indicaciones">Indicaciones (opcional)</label>
+             <textarea id="envio-indicaciones"></textarea>
+             <section>
+                <h2>Resumen del pedido</h2>
+                <p>Productos: $29.000</p>
+                <p>Domicilio (Bucaramanga): $5.000</p>
+                <p>Total: $34.000</p>
+             </section>
+             <button>Confirmar pedido</button> 
+        </form>
+        <a href="carrito.html">← Volver al carrito</a>
+    </main>
+    <footer>
+        <p>Domicilios en:</p>
+        <ul>
+            <li>Bucaramanga</li>
+            <li>Floridablanca</li>
+            <li>Piedecuesta</li>
+            <li>Girón</li>
+        </ul>
+    </footer>
+  </body>  
+</html>
