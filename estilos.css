@@ -61,6 +61,15 @@ button {
     border: none;
     border-radius: 8px;
     cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #8e0000;
+}
+
+.boton-secundario:hover {
+    background-color: #fbe9e7;
 }
 
 button:disabled {
